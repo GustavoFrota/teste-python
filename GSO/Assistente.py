@@ -11,8 +11,8 @@ def calculadora():
     MULTIPLICAÇÃO(*)
     DIVISÃO(/)
     EXPONENCIAÇÃO(**)""")
-    n1 = float(input(f'{gso} Digite o primeiro número: '))
-    n2 = float(input(f'{gso} Digite o segundo número: '))
+    n1 = float(input(f'{gso} Digite o primeiro número: ').replace(',', '.'))
+    n2 = float(input(f'{gso} Digite o segundo número: ').replace(',', '.'))
     operacao = input(f'{gso} Digite o sinal de operação: ')
 
     if operacao == '+':
@@ -36,8 +36,8 @@ def calculadora():
 def imc():
    try:
     nome = input(f'{gso} Digite o seu nome: ')
-    peso = float(input(f'{gso} Digite o seu peso: '))
-    altura = float(input(f'{gso} Digite a sua altura: '))
+    peso = float(input(f'{gso} Digite o seu peso: ').replace(',', '.'))
+    altura = float(input(f'{gso} Digite a sua altura: ').replace(',', '.'))
 
     if altura <= 0 or peso <= 0:
             print(f'{gso} ERRO: peso e altura devem ser positivos!')
@@ -63,7 +63,7 @@ def total():
     grupo = []
 
     for c in range(1, 5):
-        saldos = float(input(f'{gso} Digite o {c}ª valor: R$'))
+        saldos = float(input(f'{gso} Digite o {c}ª valor: R$').replace(',', '.'))
         grupo.append(saldos)
 
     resultado = sum(grupo)
