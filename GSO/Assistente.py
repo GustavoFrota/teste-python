@@ -58,11 +58,23 @@ def imc():
    except ValueError:
        print(f'{gso} ERRO: Digite valores númericos válidos!')
 
+def total():
+
+    grupo = []
+
+    for c in range(1, 5):
+        saldos = float(input(f'{gso} Digite o {c}ª valor: R$'))
+        grupo.append(saldos)
+
+    resultado = sum(grupo)
+    print(f'{gso} O saldo total de todas as suas contas é: R$ {resultado:.2f}')
+
 def chatbot():
     print('Chatbot iniciado! Digite "sair" para encerrar o programa')
     print("""Programas:
 Calcular
 imc
+total
 """)
 
     while True:
@@ -81,6 +93,10 @@ imc
             case 'imc':
                 sleep(1)
                 imc()
+
+            case 'total':
+                sleep(1)
+                total()
 
             case _:
                 print(f'{gso} O Comando "{mensagem}" não é reconhecido!')
