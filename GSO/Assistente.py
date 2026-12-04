@@ -63,8 +63,13 @@ def total():
     grupo = []
 
     for c in range(1, 5):
-        saldos = float(input(f'{gso} Digite o {c}ª valor: R$').replace(',', '.'))
-        grupo.append(saldos)
+        while True:
+           try:
+            saldos = float(input(f'{gso} Digite o {c}ª valor: R$').replace(',', '.'))
+            grupo.append(saldos)
+            break
+           except ValueError:
+               print(f'{gso} Erro! Digite apenas valores numéricos.')
 
     resultado = sum(grupo)
     print(f'{gso} O saldo total de todas as suas contas é: R$ {resultado:.2f}')
