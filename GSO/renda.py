@@ -1,16 +1,27 @@
 gso = 'GSO>'
 
 def renda():
-    salario = float(input(f'{gso} Digite o seu salário: R$').replace(',','.'))
+    try:
+        salario = float(input(f'{gso} Digite o seu salário: R$').replace(',','.'))
 
-    print('-'*32)
-    print(f'{gso} {salario*0.50} --> Gastos Essenciais')
-    print('-'*32)
-    print(f'{gso} {salario*0.20} --> Sonho de Consumo')
-    print('-'*32)
-    print(f'{gso} {salario*0.10} --> Lazer')
-    print('-'*32)
-    print(f'{gso} {salario*0.10} --> Reserva')
-    print('-'*32)
-    print(f'{gso} {salario*0.10} --> Investimento')
+        if salario <= 0:
+            print(f'{gso} Digite um salário maior que zero!')
+            return
 
+        distribuicao = {
+            'Gastos Essenciais': 0.50,
+            'Sonho de Consumo': 0.20,
+            'Lazer': 0.10,
+            'Reserva': 0.10,
+            'Investimento': 0.10
+        }
+
+        print('-'*40)
+
+        for categoria, percentual in distribuicao.items():
+            valor = salario * percentual
+            print(f'{gso} {valor:.2f} --> {categoria}')
+
+            print('-'*40)
+    except ValueError:
+        print(f'{gso} Digite apenas números')
