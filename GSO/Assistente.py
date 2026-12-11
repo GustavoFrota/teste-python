@@ -10,10 +10,10 @@ gso = 'GSO>' # Variável global
 def chatbot():
     print('Chatbot iniciado! Digite "sair" para encerrar o programa')
     print("""Programas:
-Calcular
-imc
-total
-renda
+(1)Calcular
+(2)imc
+(3)total
+(4)renda
 """)
 
     while True:
@@ -25,19 +25,19 @@ renda
                 print(f'{gso} Programa encerrado!')
                 break
 
-            case 'calcular':
+            case 'calcular' | '1':
                 sleep(1)
                 calculadora()
 
-            case 'imc':
+            case 'imc' | '2':
                 sleep(1)
                 imc()
 
-            case 'total':
+            case 'total' | '3':
                 sleep(1)
                 total()
 
-            case 'renda':
+            case 'renda' | '4':
                 sleep(1)
                 renda()
 
