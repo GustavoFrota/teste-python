@@ -3,6 +3,7 @@ from time import sleep
 from calculadora import calculadora
 from imc import imc
 from total import total
+from renda import renda
 
 gso = 'GSO>' # Variável global
 
@@ -12,6 +13,7 @@ def chatbot():
 Calcular
 imc
 total
+renda
 """)
 
     while True:
@@ -34,6 +36,10 @@ total
             case 'total':
                 sleep(1)
                 total()
+
+            case 'renda':
+                sleep(1)
+                renda()
 
             case _:
                 print(f'{gso} O Comando "{mensagem}" não é reconhecido!')
