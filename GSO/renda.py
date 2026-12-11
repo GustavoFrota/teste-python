@@ -15,6 +15,7 @@ def renda():
             'Reserva': 0.10,
             'Investimento': 0.10
         }
+        print("RENDA ORGANIZADA")
 
         print('-'*40)
 
