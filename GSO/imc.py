@@ -2,6 +2,7 @@ gso = 'GSO>'
 
 def imc():
    try:
+    print(f'{gso} Iniciando IMC')
     nome = input(f'{gso} Digite o seu nome: ')
     peso = float(input(f'{gso} Digite o seu peso: ').replace(',', '.'))
     altura = float(input(f'{gso} Digite a sua altura: ').replace(',', '.'))

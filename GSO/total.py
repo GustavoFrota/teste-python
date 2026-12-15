@@ -1,6 +1,7 @@
 gso = 'GSO>'
 
 def total():
+    print(f'{gso} Iniciando soma de capital')
 
     grupo = []
 

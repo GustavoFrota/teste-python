@@ -1,6 +1,7 @@
 gso = 'GSO>'
 
 def renda():
+    print(f'{gso} Iniciando organizador de renda')
     try:
         salario = float(input(f'{gso} Digite o seu salário: R$').replace(',','.'))
 
