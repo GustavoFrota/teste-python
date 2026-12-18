@@ -16,8 +16,8 @@ def total():
                 except ValueError:
                     print(f'{gso} Erro! Digite apenas valores numéricos.')
 
-            resultado = sum(grupo)
-            print(f'{gso} O saldo total de todas as suas contas é: R$ {resultado:.2f}')
+        resultado = sum(grupo)
+        print(f'{gso} O saldo total de todas as suas contas é: R${resultado:.2f}')
 
         r = str(input(f'{gso} Gostaria de continuar? [S/N]: ')).upper().strip()[0]
 
